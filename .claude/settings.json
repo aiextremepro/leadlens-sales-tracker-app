@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Bash(npm run dev)",
+      "Bash(npm run build)",
+      "Bash(npm run preview)",
+      "Bash(git status)",
+      "Bash(git diff*)",
+      "Bash(git log*)"
+    ],
+    "deny": [
+      "Read(.env*)",
+      "Write(.env*)",
+      "Write(supabase/migrations/**)"
+    ],
+    "require": [
+      "Edit(src/types/database.ts)",
+      "Edit(package.json)",
+      "Edit(vite.config.ts)",
+      "Edit(tsconfig.json)",
+      "Edit(src/lib/supabase.ts)",
+      "Write(src/types/database.ts)",
+      "Write(package.json)",
+      "Write(vite.config.ts)",
+      "Write(tsconfig.json)",
+      "Write(src/lib/supabase.ts)"
+    ]
+  }
+}
